@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "git-archaeologist": {
+      "command": "/ABSOLUTE/PATH/TO/git-archaeologist-mcp/.venv/bin/git-archaeologist",
+      "args": [],
+      "env": {
+        "DEFAULT_REPO_PATH": "/ABSOLUTE/PATH/TO/ANY/LOCAL/GIT/REPO",
+        "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+      }
+    }
+  }
+}
